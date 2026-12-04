@@ -11,6 +11,6 @@
 		"css-check": "./node_modules/.bin/sass app/scss/mossley.scss tmp/theme-check.css --style=compressed --no-source-map --silence-deprecation=import --load-path=app/scss && cmp app/assets/builds/mossley/theme.css tmp/theme-check.css"
 	},
 	"engines": {
-		"node": "24.20.0"
+		"node": "26.13.0"
 	}
 }
